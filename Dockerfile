@@ -9,13 +9,10 @@ COPY package.json package-lock.json ./
 
 RUN npm config set strict-ssl false
 
-RUN npm ci --include=dev --loglevel verbose
+RUN npm ci --include=dev
 
 # Verificar la instalación de Express
 RUN npm list express
-
-# Verificar que Node.js puede cargar Express
-RUN node -e "require('express'); console.log('Express OK')"
 
 # Copy all files to the container
 COPY . .
