@@ -1,4 +1,4 @@
-# notes-app-cicd
+# notes-app
 This is a simple application that allows for adding, deleting, and updating text notes via a web browser. A Dockerfile has been created, and specific commands are used to bypass SSL certificate validation, as the application operates within a corporate network.
 
 ## Prerequisites
@@ -9,7 +9,7 @@ This is a simple application that allows for adding, deleting, and updating text
 git clone https://github.com/braulioAlonso/note_app.git
 ```
 ```
-cd note-app
+cd note_app
 ```
 ```
 npm install
