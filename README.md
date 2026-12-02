@@ -1,29 +1,28 @@
 # notes-app-cicd
-Aplicación Node.js simple con pruebas unitarias para mostrar cómo automatizar la ejecución de pruebas y el despliegue usando Github Actions
+This is a simple application that allows for adding, deleting, and updating text notes via a web browser. A Dockerfile has been created, and specific commands are used to bypass SSL certificate validation, as the application operates within a corporate network.
 
 ## Prerequisites
-> - Cuenta de [Github](https://github.com/) para configurar la integración y despliegue continuo
-> - [Node.js](https://nodejs.org/en/download/) instalado
+> - [Node.js](https://nodejs.org/en/download/) installed
 
-## Instalación
+## Installation
 ```
-git clone https://github.com/gabvillacis/notes-app-cicd.git
+git clone https://github.com/braulioAlonso/note_app.git
 ```
 ```
-cd notes-app-cicd
+cd note-app
 ```
 ```
 npm install
 ```
 
-## Ejecución
+## Running the application
 ```
 node app.js
 ```
-Ingresa a http://localhost:3000 en tu navegador
+Access http://localhost:3000 in your browser.
 
-## Test
-Para ejecutar los tests:
+## Testing
+To run the tests:
 ```
 npm test
 ```
